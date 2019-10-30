@@ -5,10 +5,10 @@
 ### **Installation**
 ## **Using NuGet Package**
 1. Install the NuGet Package
-PM> Install-Package MVCGrid.Net
+> PM> Install-Package MVCGrid.Net
 2. Add the javascript reference to your _Layout page after jquery is referenced:
-<!-- Be sure this is after jquery reference -->
-<script src="~/MVCGridHandler.axd/script.js"></script>
+> <!-- Be sure this is after jquery reference -->
+> <script src="~/MVCGridHandler.axd/script.js"></script>
 3. Add your grid definitions to the RegisterGrids method in the MVCGridConfig file under the App_Start folder. See below for example.
 4. Use the grids in your view by adding the using @using MVCGrid.Web and then the html helper @Html.MVCGrid("YourGridName")
 ## **Manually Installing**
