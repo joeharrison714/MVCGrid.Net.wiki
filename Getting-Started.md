@@ -23,9 +23,11 @@ Add the following contents to the new file inside the namespace section:
         `// add your Grid definitions here, using the MVCGridDefinitionTable.Add method`
     `}`
 `}`
-Add the following line to Global.asax in the Application_Start() method
-MVCGridConfig.RegisterGrids();
+
+Add the following line to Global.asax in the Application_Start() method 
+`MVCGridConfig.RegisterGrids();`
 Add the following to your web.config:
+
 >   <system.webServer>
 >     <handlers>
 >       <add name="MVCGridHandler" verb="*" path="MVCGridHandler.axd" type="MVCGrid.Web.MVCGridHandler, MVCGrid" />
