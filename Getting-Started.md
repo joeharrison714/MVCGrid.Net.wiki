@@ -33,9 +33,12 @@ Add the following to your web.config:
 >       <add name="MVCGridHandler" verb="*" path="MVCGridHandler.axd" type="MVCGrid.Web.MVCGridHandler, MVCGrid" />
 >     </handlers>
 >   </system.webServer>
+
 Add the javascript reference to your _Layout page after jquery is referenced:
-<!-- Be sure this is after jquery reference -->
-<script src="~/MVCGridHandler.axd/script.js"></script>
+
+> <!-- Be sure this is after jquery reference -->
+> <script src="~/MVCGridHandler.axd/script.js"></script>
+
 Add your grid definitions to the method above. See below for example.
 Use the grids in your view by adding the using @using MVCGrid.Web and then the html helper @Html.MVCGrid("YourGridName")
 Creating Grid Definitions
