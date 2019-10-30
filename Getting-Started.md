@@ -15,22 +15,22 @@
 Add a reference to MVCGrid.dll
 Create a file called MVCGridConfig.cs under the App_Start folder
 Add the following contents to the new file inside the namespace section:
-using MVCGrid.Web;
-public class MVCGridConfig
-{
-    public static void RegisterGrids()
-    {
-        // add your Grid definitions here, using the MVCGridDefinitionTable.Add method
-    }
-}
+`using MVCGrid.Web;`
+`public class MVCGridConfig`
+`{`
+    `public static void RegisterGrids()`
+    `{`
+        `// add your Grid definitions here, using the MVCGridDefinitionTable.Add method`
+    `}`
+`}`
 Add the following line to Global.asax in the Application_Start() method
 MVCGridConfig.RegisterGrids();
 Add the following to your web.config:
-  <system.webServer>
-    <handlers>
-      <add name="MVCGridHandler" verb="*" path="MVCGridHandler.axd" type="MVCGrid.Web.MVCGridHandler, MVCGrid" />
-    </handlers>
-  </system.webServer>
+>   <system.webServer>
+>     <handlers>
+>       <add name="MVCGridHandler" verb="*" path="MVCGridHandler.axd" type="MVCGrid.Web.MVCGridHandler, MVCGrid" />
+>     </handlers>
+>   </system.webServer>
 Add the javascript reference to your _Layout page after jquery is referenced:
 <!-- Be sure this is after jquery reference -->
 <script src="~/MVCGridHandler.axd/script.js"></script>
