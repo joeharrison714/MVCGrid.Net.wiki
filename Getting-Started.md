@@ -28,11 +28,11 @@ Add the following line to Global.asax in the Application_Start() method
 `MVCGridConfig.RegisterGrids();`
 Add the following to your web.config:
 
->   <system.webServer>
->     <handlers>
->       <add name="MVCGridHandler" verb="*" path="MVCGridHandler.axd" type="MVCGrid.Web.MVCGridHandler, MVCGrid" />
->     </handlers>
->   </system.webServer>
+`   <system.webServer>`
+     `<handlers>`
+       `<add name="MVCGridHandler" verb="*" path="MVCGridHandler.axd" type="MVCGrid.Web.MVCGridHandler, MVCGrid" />`
+     `</handlers>`
+   `</system.webServer>`
 
 Add the javascript reference to your _Layout page after jquery is referenced:
 
