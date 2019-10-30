@@ -1,4 +1,4 @@
-**### Prerequisites**
+### **Prerequisites**
 * MVC 3 or greater
 * jQuery
 * Bootstrap 3 (Or you can create your own custom style.)
